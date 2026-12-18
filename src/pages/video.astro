@@ -1,0 +1,148 @@
+---
+// Client catalog: the short-video types we make, with real samples and prices (AZ). Linked from DMs, not from the site nav.
+const base = import.meta.env.BASE_URL;
+const img = (id) => `${base}video/img/${id}.jpg`;
+const reel = (h, id) => `https://www.instagram.com/${h}/reel/${id}/`;
+
+const types = [
+  {
+    name: 'Animasiya izah videosu',
+    text: 'Bir sualı sadə animasiya ilə izah edirik: necə işləyir, niyə belədir. Mövzu sizindir, sonda sizin adınız və əlaqə nömrəniz.',
+    price: '19 ₼',
+    unit: '10 dəqiqəyə qədər',
+    proof: '«Prinsipi Nədir?» səhifəmiz: 18,7K izləyici, son 30 gündə 652K baxış.',
+    handle: 'prinsipinedir',
+    samples: [
+      { id: 'Dgp3H2LN8so', title: 'Maşını səhər on dəqiqə qızdırırsan?', likes: '632' },
+      { id: 'DgvAiRWtsg2', title: 'Dostun küçədə yerimir, elə bil qaçır?', likes: '607' },
+      { id: 'Dg7_OC_IEOo', title: '«Pis yuxu görsən, heç kimə danışma.»', likes: '441' },
+    ],
+  },
+  {
+    name: 'AI hekayə seriyası',
+    text: 'Personajlar, hissələr, hər hissənin sonunda sual: izləyici şərhdə seçir, hekayə ona görə davam edir.',
+    price: '70 ₼-dan',
+    unit: 'bir hissə',
+    proof: '«Nə Edərdin?» seriyamız: ən çox baxılan hissələrə 60–70 şərh yazılıb.',
+    handle: 'ne_ederdin',
+    samples: [
+      { id: 'DfSR_n_R0iF', title: 'Elnurun atası kimdi?', likes: '1 286' },
+      { id: 'Dfe69S1xM6W', title: 'Niyə sən seçilmisən?', likes: '1 163' },
+      { id: 'DfUDR_nxI7Y', title: 'Milyoner biznesmen toyuna çağırıb', likes: '975' },
+    ],
+  },
+];
+
+
+const world = [
+  { id: '8n_DeE0DBXA', url: 'https://www.youtube.com/shorts/8n_DeE0DBXA', by: 'SciePro', views: '75,1M', kind: 'AI video' },
+  { id: 'VS1Z_Q-Klt8', url: 'https://www.youtube.com/shorts/VS1Z_Q-Klt8', by: 'Ricks Clips', views: '31,5M', kind: 'AI hekayə' },
+  { id: 'a-QDD6XPavY', url: 'https://www.youtube.com/shorts/a-QDD6XPavY', by: 'Zack D. Films', views: '19,5M', kind: 'AI video' },
+  { id: 'yzI56JbTbwY', url: 'https://www.youtube.com/shorts/yzI56JbTbwY', by: 'MagicalAIStories', views: '14,3M', kind: 'AI hekayə' },
+  { id: 'Dd7ZBc4MMhL', url: 'https://www.instagram.com/reel/Dd7ZBc4MMhL/', by: 'whyrd_ig', views: '9,0M', kind: 'Animasiya izah' },
+  { id: 'DerRE1gstj_', url: 'https://www.instagram.com/reel/DerRE1gstj_/', by: 'dontopenit.stories', views: '6,6M', kind: 'AI hekayə seriyası' },
+  { id: 'Decx_1-BbXw', url: 'https://www.instagram.com/reel/Decx_1-BbXw/', by: 'lastoneleftstories', views: '3,8M', kind: 'AI hekayə seriyası' },
+  { id: 'DcHROs4xVrV', url: 'https://www.instagram.com/reel/DcHROs4xVrV/', by: 'swolotips', views: '3,5M', kind: 'AI video' },
+  { id: 'XOBX67AEFTs', url: 'https://www.youtube.com/shorts/XOBX67AEFTs', by: 'Satisfy Codes', views: '1,2M', kind: 'Animasiya izah' },
+];
+
+const steps = ['Mövzunu yazırsınız', 'Ssenarini göndəririk, birlikdə düzəldirik', 'Hazır videonu göndəririk'];
+---
+<html lang="az">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Video sifarişi</title>
+    <meta name="description" content="Instagram və TikTok üçün animasiya izah videoları və AI hekayə seriyaları, Azərbaycan dilində. Nümunələr və qiymətlər." />
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root { --bg:#13213f; --card:#1a2b50; --line:#2c4170; --ink:#f3ecd9; --dim:#b9c1d6; --hi:#ffd84a; }
+      * { box-sizing:border-box; min-width:0; }
+      html, body { margin:0; background:var(--bg); color:var(--ink); }
+      body { font:17px/1.55 Inter, system-ui, sans-serif; overflow-x:clip;
+        background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+        background-size:32px 32px; }
+      main { max-width:980px; margin:0 auto; padding:clamp(28px,6vw,64px) max(5vw,16px) 48px; }
+      h1, h2 { font-family:Archivo, sans-serif; font-weight:800; line-height:1.05; margin:0; }
+      h1 { font-size:clamp(34px,6vw,54px); }
+      .lead { color:var(--dim); max-width:56ch; margin:14px 0 0; }
+      section.type { background:var(--card); border:1px solid var(--line); padding:clamp(18px,3vw,28px); margin-top:28px; }
+      .head { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 24px; align-items:flex-start; }
+      h2 { font-size:clamp(26px,4vw,34px); }
+      .price { text-align:right; }
+      .price b { display:block; font:800 clamp(30px,5vw,40px)/1 Archivo, sans-serif; color:var(--hi); }
+      .price span { color:var(--dim); font-size:15px; }
+      .type p { max-width:60ch; margin:12px 0 0; }
+      .proof { color:var(--dim); font-size:15px; }
+      .reels { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:18px; }
+      .reels a { color:var(--ink); text-decoration:none; display:block; }
+      .reels img { width:100%; height:auto; aspect-ratio:9/16; object-fit:cover; display:block; border:1px solid var(--line); }
+      .reels a:hover img, .reels a:focus-visible img { border-color:var(--hi); }
+      .reels a:focus-visible { outline:2px solid var(--hi); outline-offset:3px; }
+      .reels small { display:block; overflow-wrap:anywhere; margin-top:6px; font-size:14px; line-height:1.3; }
+      .reels em { font-style:normal; color:var(--hi); font-size:13px; }
+      .extra { margin-top:28px; border-top:2px solid var(--hi); padding-top:18px; }
+      .extra b { color:var(--hi); }
+      ol { list-style:none; padding:0; margin:18px 0 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+      ol li { background:var(--card); border:1px solid var(--line); padding:16px; }
+      ol li span { display:block; font:800 28px/1 Archivo, sans-serif; color:var(--hi); margin-bottom:8px; }
+      .cta { margin-top:32px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+      .cta a { background:var(--hi); color:#13213f; font:800 18px Archivo, sans-serif; padding:14px 26px; text-decoration:none; }
+      .cta a:focus-visible { outline:2px solid var(--ink); outline-offset:3px; }
+      @media (max-width:640px) { .price { text-align:left; } ol { grid-template-columns:1fr; } .reels { gap:8px; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Instagram və TikTok üçün qısa videolar</h1>
+      <p class="lead">Animasiya izahları və AI hekayələr, Azərbaycan dilində səsləndirmə ilə. Aşağıda öz səhifələrimizdəki videolar var.</p>
+
+      {types.map((t) => (
+        <section class="type">
+          <div class="head">
+            <h2>{t.name}</h2>
+            <div class="price"><b>{t.price}</b><span>{t.unit}</span></div>
+          </div>
+          <p>{t.text}</p>
+          <p class="proof">{t.proof}</p>
+          <div class="reels">
+            {t.samples.map((s) => (
+              <a href={reel(t.handle, s.id)} target="_blank" rel="noopener">
+                <img src={img(s.id)} alt={s.title} loading="lazy" width="360" height="640" />
+                <small>{s.title}<br /><em>{s.likes} bəyənmə</em></small>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      <div class="extra">
+        <p>Həmçinin: <b>AI UGC</b> (kameraya danışan AI personaj) və <b>reklam videoları</b>, 50 ₼-dan.</p>
+      </div>
+
+
+      <h2 style="margin-top:36px">Dünyadan nümunələr</h2>
+      <p class="lead">Bu videolar bizim deyil, başqa yaradıcılarındır. Bu formatda sizə də hazırlaya bilərik.</p>
+      <div class="reels world">
+        {world.map((w) => (
+          <a href={w.url} target="_blank" rel="noopener">
+            <img src={`${base}video/world/${w.id}.jpg`} alt={`${w.by}: ${w.kind}`} loading="lazy" width="360" height="640" />
+            <small>@{w.by}<br /><em>{w.views} baxış · {w.kind}</em></small>
+          </a>
+        ))}
+      </div>
+
+      <h2 style="margin-top:36px">Necə işləyir</h2>
+      <ol>
+        {steps.map((s, i) => (<li><span>{i + 1}</span>{s}</li>))}
+      </ol>
+
+      <div class="cta">
+        <a href="https://www.instagram.com/ne_ederdin/" target="_blank" rel="noopener">Instagram-da yazın</a>
+      </div>
+    </main>
+  </body>
+</html>
