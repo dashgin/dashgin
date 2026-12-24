@@ -1,7 +1,7 @@
 ---
 app: 'Pinglist'
 platforms: 'for iPhone and Android'
-effective: 2026-12-24
+effective: 2026-12-25
 ---
 
 Pinglist watches things for you, such as a price, a series or a news topic, and tells you when they change. To do that, our server has to know what you asked it to watch. We do not show ads, we do not track you across other apps or sites, and we do not sell your data.
@@ -13,6 +13,7 @@ Pinglist watches things for you, such as a price, a series or a news topic, and 
 - **Your notification address.** If you turn on notifications, we keep the token that lets us send them to your phone.
 - **Your time zone,** so the evening summary comes in the evening.
 - **Your Apple sign-in, only if you use it.** We keep the identifier Apple gives us and the email address you choose to share, which can be Apple's private relay address.
+- **Your plan, only if you buy Pro.** Which subscription you have, which store sold it, and when it ends. We never see your card or your payment details.
 
 What you type while searching is used to find results. We do not save it with your account.
 
@@ -20,12 +21,13 @@ What you type while searching is used to find results. We do not save it with yo
 
 - **The sites and services you watch.** Our server visits them for you. They see our server, not you. Pictures in the app are loaded straight from those sites, so they can see your phone's IP address, as with any web page.
 - **Search sources.** What you type is sent from our server to services such as TVmaze, Apple, Steam, CoinGecko and YouTube to find matches. It is sent without your account number. News topics are matched on our own server.
+- **Purchases** are handled by Apple or Google. RevenueCat checks them for us: it gets your purchase and your random account number, and it can see technical details such as your phone's model, system version and country.
 - **Notifications** travel through Expo and then Apple or Google.
 - **Hosting.** Our server runs on Oracle Cloud, and Cloudflare carries the traffic. Like any web server, they may keep short-lived technical logs, such as IP address, time and page requested, for security and to fix problems.
 
 ## Deleting your data
 
-In the app, open Settings and tap "Delete everything". Your account, watches, lists and alerts are erased from our database at once and cannot be brought back. Deleting the app from your phone does not erase them, so use this button first. Backups, if any, are overwritten over time.
+In the app, open Settings and tap "Delete everything". Your account, watches, lists and alerts are erased from our database at once and cannot be brought back. Deleting the app from your phone does not erase them, so use this button first. Backups, if any, are overwritten over time. Deleting your account does not cancel Pro: cancel it in the App Store or Google Play. RevenueCat keeps its record of the purchase, under the random account number. Email us if you want that erased too.
 
 ## Children
 
@@ -41,4 +43,4 @@ You can see everything we keep about your watches in the app, and erase it there
 
 ## Changes
 
-If a future version changes any of this, for example by adding purchases or crash reports, we will update this page and the store privacy labels before that version is released, and change the date at the top.
+If a future version changes any of this, for example by adding crash reports, we will update this page and the store privacy labels before that version is released, and change the date at the top.
