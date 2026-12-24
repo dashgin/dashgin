@@ -19,7 +19,7 @@ What you type while searching is used to find results. We do not save it with yo
 ## Who else is involved
 
 - **The sites and services you watch.** Our server visits them for you. They see our server, not you. Pictures in the app are loaded straight from those sites, so they can see your phone's IP address, as with any web page.
-- **Search sources.** What you type is sent from our server to services such as TVmaze, Apple, Steam, CoinGecko, YouTube and Google News to find matches. It is sent without your account number.
+- **Search sources.** What you type is sent from our server to services such as TVmaze, Apple, Steam, CoinGecko and YouTube to find matches. It is sent without your account number. News topics are matched on our own server.
 - **Notifications** travel through Expo and then Apple or Google.
 - **Hosting.** Our server runs on Oracle Cloud, and Cloudflare carries the traffic. Like any web server, they may keep short-lived technical logs, such as IP address, time and page requested, for security and to fix problems.
 
